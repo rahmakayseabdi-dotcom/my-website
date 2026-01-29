@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    animation: bgChange 15s infinite;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    border: none;
+    background: #00bcd4;
+    color: white;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgChange {
+    0% {
+        background-image: url("Untitled-2.png");
+    }
+    33% {
+        background-image: url("Untitled-1.png");
+    }
+    66% {
+        background-image: url("Untitled-2-Recovered.png");
+    }
+    100% {
+        background-image: url("Untitled-1-Recovered.png");
+    }
+}
+
+/* SERVICES */
+.services {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
